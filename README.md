@@ -45,13 +45,13 @@ Docker: `docker build -t notes . && docker run -p 3000:3000 -v notes-data:/app/d
 AI tool: Claude. Prompts are summarised from my chat for readability.
 
 ### 1. Building the app
-- **Prompt :** Build the assignment with the suggested stack (Vue 3, Express, SQLite, Tailwind CSS) and use daisyUI for the interface.
+- **Prompt :** Build the assignment with the suggested stack (Vue 3, Express, SQLite, Tailwind CSS) and use daisyUI for the interface .
 - **AI output:** A REST API with a SQLite database and a Vue UI with cards, search, and modals for editing and deleting.
 - **How I verified it:** I ran the app locally and created notes through the UI.
 - **Decision:** I chose the suggested stack and added daisyUI for ready-made, consistent components.
 
 ### 2. Improving the design
-- **Prompt :** The interface looks too plain; add something to make it more interesting.
+- **Prompt :** The interface looks too plain; add something to make it more interesting, such as the dark mode or a feature that is eye catching for user attention .
 - **AI output:** Gradient header, coloured cards, hover and list animations, dark mode toggle and popup messages.
 - **How I verified it:** I replaced `App.vue`, rebuilt the app and checked that it ran.
 - **Why:** The first version worked but looked too basic.
